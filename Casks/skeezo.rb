@@ -1,6 +1,6 @@
 cask "skeezo" do
-  version "0.1.9"
-  sha256 "9d1eee85c0811558923012bca9f9a8feab14a92ea3344c427406cd6c96fc5b54"
+  version "0.1.10"
+  sha256 "9d1601af07dfb0f512bf7aa9c9e4063b218e8ff854bc95a79358144179d74e83"
 
   url "https://dl.skeezo.dev/releases/#{version}/Skeezo.dmg",
       verified: "dl.skeezo.dev/"
